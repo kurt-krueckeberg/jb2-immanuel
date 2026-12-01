@@ -6,60 +6,47 @@
 
 ## Conservatively Accurate Transliteration
 
-```{code-block} text
+```{div} doc-text
+Kirchenordnung der Deutsch evangel. lutherischen St. ImanuelsGemeinde\
+Union Township Adams County Indiana.
 
-             Kirchenordnung
+1. A.\
+\
+Einleitung.
+\
+Da in einer christlichen Gemeinde dem Worte Gottes gemäß Alles ehrlich und ordentlich zugehen
+soll, (1 Cor 14, 4) so haben wir die Unterzeichneten Gemeindeglieder es für gut angesehen, dem
+Worte Gottes gemäß, und auch in eine Ordnung zu thun und Bestimmungen zu treffen, nach denen es
+bei der Verwaltung unserer inneren und äußeren Angelegenheiten gehalten werden soll.
 
-der Deutsch evangel. lutherischen St. Imanuels-
-
-              Gemeinde
-
-      Union Township Adams County Indiana.
-
-               1. A.
-
-            Einleitung.
-
-Da in einer christlichen Gemeinde dem Worte Gottes
-gemäß Alles ehrlich und ordentlich zugehen soll, (1 Cor 14, 4)
-so haben wir die Unterzeichneten Gemeindeglieder es für
-gut angesehen, dem Worte Gottes gemäß, und auch in eine Ord-
-nung zu thun und Bestimmungen zu treffen, nach denen es bei
-der Verwaltung unserer inneren und äußeren Angelegenheiten
-gehalten werden soll.
-
-             2. A.
-
-       Name der Kirche und Gemeinde
+2. A.\
+\
+Name der Kirche und Gemeinde
 
 Die Gemeinde soll heißen, und auch für künftige Zeiten sein
-und bleiben, die Deutsch evangel. lutherische St Imanu-
-elsgemeinde, Union Township, Adams County, Indiana.
+und bleiben, die Deutsch evangel. lutherische St Imanuelsgemeinde, Union Township, Adams County, Indiana.
 
-            3. A.
-
-        Bekenntniß der Gemeinde.
-
-Die Gemeinde bekennt sich zu den sämtlichen canonischen
-Büchern, des alten und neuen Testaments als Gottes geoffen-
-bartem Worte, und zu sämtlichen Symbolen der lutherischen
-Kirche (wie solche in dem Concordienbuche von 1580 zu finden sind)
-als der reinen und unverfälschten Darlegung und Erklährung
-des göttlichen Wortes, nach welcher die Lehre geprüft, und alle
-etwa vorfallende Lehrstreitigkeiten entschieden werden sol-
-len. Die Bekenntnisβschriften der Kirche sind: Das apostolische,
-das nicänische, das athanasische Sÿmbolum; der ungeänderte aug-
-burgische Confession, deren Apologi (oder Schutzschrift) die schmal-
-kaltischen Artikel, D. Luthers größer und kleiner Catechis-
-muß und die Concordienformel.
+3. A.\
+\
+Bekenntniß der Gemeinde.\
+\
+Die Gemeinde bekennt sich zu den sämtlichen canonischen Büchern, des alten und neuen Testaments
+als Gottes geoffenbartem Worte, und zu sämtlichen Symbolen der lutherischen Kirche (wie solche
+in dem Concordienbuche von 1580 zu finden sind) als der reinen und unverfälschten Darlegung und
+Erklährung des göttlichen Wortes, nach welcher die Lehre geprüft, und alle etwa vorfallende
+Lehrstreitigkeiten entschieden werden sollen. Die Bekenntnisβschriften der Kirche sind: Das
+apostolische, das nicänische, das athanasische Sÿmbolum; der ungeänderte augburgische
+Confession, deren Apologi (oder Schutzschrift) die schmal- kaltischen Artikel, D. Luthers
+größer und kleiner Catechismuß und die Concordienformel.
 ```
 
 ## Contemporary German Version
 
-```{code-block} text
+```{div} doc-text
 
-            1. A.
-         Einleitung.
+1. A.
+
+Einleitung.
 
 Da in einer christlichen Gemeinde dem Worte Gottes gemäß alles ehrlich und
 ordentlich zugehen soll (1 Kor. 14, 4), so haben wir, die unterzeichneten
@@ -67,17 +54,17 @@ Gemeindeglieder, es für gut angesehen, dem Worte Gottes gemäß, und auch eine
 Ordnung zu tun und Bestimmungen zu treffen, nach denen es bei der Verwaltung
 unserer inneren und äußeren Angelegenheiten gehalten werden soll.
 
-            2. A.
+2. A.
 
-     Name der Kirche und Gemeinde
+Name der Kirche und Gemeinde
 
 Die Gemeinde soll heißen und auch für künftige Zeiten sein und bleiben: die
 Deutsch-evangelisch-lutherische St. Immanuelsgemeinde, Union Township, Adams
 County, Indiana.
 
-           3. A.
+3. A.
 
-     Bekenntnis der Gemeinde.
+Bekenntnis der Gemeinde.
 
 Die Gemeinde bekennt sich zu den sämtlichen kanonischen Büchern des Alten und
 Neuen Testaments als Gottes geoffenbartem Wort, und zu sämtlichen Symbolen der
