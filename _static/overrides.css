@@ -55,3 +55,8 @@ img.image-override,
 .no-zebra-rowspan-table tbody th {
   background-color: transparent !important;
 }
+
+/* class for making ordered list display lowercase letters instead */
+.alpha ol {
+	list-style-type: lower-alpha;
+}

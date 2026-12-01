@@ -13,14 +13,16 @@ the next page) to complete the thought of Article 6.
 ```
 
 ```{code-block} text
+4. A.
 
-   4. A.
-   Bedingungen der Aufnahme in die Gemeinde.
+Bedingungen der Aufnahme in die Gemeinde.
 
-   Es kann niemand Glied der Gemeinde werden als wer,
+   Es kann niemand Glied der Gemeinde werden als wer,\
+:::{div}
+:class: alpha
 a. getauft ist.
-b. sich zur hl. Schrift alten und neuen Testaments als Got-
-   tes geoffenbarten Worte als Regel und Richtschnur des
+b. sich zur hl. Schrift alten und neuen Testaments als Gottes
+   geoffenbarten Worte als Regel und Richtschnur des
    Glaubens und Lebens, und zu den Artickel 3 angeführten
    Bekenntnißschriften der lutherischen Kirche bescheint.
 c. nicht in offenbaren Werken des Fleisches lebt (Gab 5,19)
@@ -28,34 +30,33 @@ c. nicht in offenbaren Werken des Fleisches lebt (Gab 5,19)
    der Kraft des hl Geistes, wie es den Heiligen zustehet, zu
    Haus und auf dem Felde zu wandeln gesonnen ist.
 d. sich den bereits gemeinschaftlich festgestellten und etwa noch zu
-   treffenden Bestimmungen, so sie dem Worte Gottes nicht zuwi-
-   der sind, unterwirft.
+   treffenden Bestimmungen, so sie dem Worte Gottes nicht zuwider
+   sind, unterwirft.
 e. sich in brüderlicher Liebe zurecht weisen lassen will wenn
    er fehl, oder vermeintlich gefehlt hat.
 f. auch unter Verhältnißen nach Vermögen zur Unterhaltung
    des Predigamtes, Schulehrers Kirche und Schule, und was
    sonst noch für Ausgaben sein, beizutragen gesonnen
    ist.
+:::
 
+5. Ar.
 
-   5. Ar.
-   Stimm und Wahlfähigkeit.
+Stimm und Wahlfähigkeit.
 
-   Wählbar zu einem Amte in der Gemeinde sind alle
-   diejenigen männlichen Mitglieder, die das 23 Lebensjahr
-   zurückgeleget haben und wenigstens ein Jahr Gemeinde-
-   glieder gewesen sind. Aber stimmberechtigt sind alle, die wel-
-   che das 21te Lebensjahr erfüllt haben, mit zurücklegung
-   daselben Jahres sie auch die Ordnung, zum Zeichen ihrer
-   Übereinstimmung, zu unterschreiben haben.
+Wählbar zu einem Amte in der Gemeinde sind alle diejenigen männlichen Mitglieder, die das 23
+Lebensjahr zurückgeleget haben und wenigstens ein Jahr Gemeindeglieder gewesen sind. Aber
+stimmberechtigt sind alle, die welche das 21te Lebensjahr erfüllt haben, mit zurücklegung
+daselben Jahres sie auch die Ordnung, zum Zeichen ihrer Übereinstimmung, zu unterschreiben
+haben.
 
-   6. Ar.
-   Gewalt der Gemeinde
+6. Ar.
 
-   Die Gemeinde in ihrer Gesamtheit hat die oberste und
-   höchste Gewalt der innere und äussere Verwaltung der
-   kirchlichen und Gemeindeangelegenheiten, und alle Beamten.
-   der Gemeinde können nur im Auftrage derselben handeln.
+Gewalt der Gemeinde
+
+Die Gemeinde in ihrer Gesamtheit hat die oberste und höchste Gewalt der innere und äussere
+Verwaltung der kirchlichen und Gemeindeangelegenheiten, und alle Beamten. der Gemeinde können
+nur im Auftrage derselben handeln.
 ```
 
 ## In Modern German
