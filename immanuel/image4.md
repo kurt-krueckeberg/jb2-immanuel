@@ -7,8 +7,7 @@
 ## Conservatively Accurate Transliteration
 
 ```{div} doc-text
-Kirchenordnung der Deutsch evangel. lutherischen St. ImanuelsGemeinde\
-Union Township Adams County Indiana.
+Kirchenordnung der Deutsch evangel. lutherischen St. ImanuelsGemeinde\ Union Township Adams County Indiana.
 
 1. A.
 
