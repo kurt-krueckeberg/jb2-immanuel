@@ -10,26 +10,26 @@
 Kirchenordnung der Deutsch evangel. lutherischen St. ImanuelsGemeinde\
 Union Township Adams County Indiana.
 
-1. A.\
-\
+1. A.
+
 Einleitung.
-\
+
 Da in einer christlichen Gemeinde dem Worte Gottes gemäß Alles ehrlich und ordentlich zugehen
 soll, (1 Cor 14, 4) so haben wir die Unterzeichneten Gemeindeglieder es für gut angesehen, dem
 Worte Gottes gemäß, und auch in eine Ordnung zu thun und Bestimmungen zu treffen, nach denen es
 bei der Verwaltung unserer inneren und äußeren Angelegenheiten gehalten werden soll.
 
-2. A.\
-\
+2. A.
+
 Name der Kirche und Gemeinde
 
 Die Gemeinde soll heißen, und auch für künftige Zeiten sein
 und bleiben, die Deutsch evangel. lutherische St Imanuelsgemeinde, Union Township, Adams County, Indiana.
 
-3. A.\
-\
-Bekenntniß der Gemeinde.\
-\
+3. A.
+
+Bekenntniß der Gemeinde.
+
 Die Gemeinde bekennt sich zu den sämtlichen canonischen Büchern, des alten und neuen Testaments
 als Gottes geoffenbartem Worte, und zu sämtlichen Symbolen der lutherischen Kirche (wie solche
 in dem Concordienbuche von 1580 zu finden sind) als der reinen und unverfälschten Darlegung und
