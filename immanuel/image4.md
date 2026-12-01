@@ -80,7 +80,8 @@ Konkordienformel.
 
 ## English Translation
 
-### 1st Article:. Introduction.
+```{div} doc-text
+1st Article: Introduction.
 
 Since in a Christian congregation, according to the Word of God, everything
 should proceed honestly and orderly (1 Cor. 14:4), we, the undersigned
@@ -88,13 +89,13 @@ congregational members, have deemed it good, according to the Word of God, to
 also establish an Order and to make stipulations according to which the
 administration of our internal and external affairs shall be conducted.
 
-### 2nd Articvle: Name of the Church and Congregation
+2nd Article: Name of the Church and Congregation
 
 The congregation shall be called, and also for future times be and remain: the
 German Evangelical Lutheran St. Immanuel’s Congregation, Union Township, Adams
 County, Indiana.
 
-### 3rd Article: Confession of the Congregation.
+3rd Article: Confession of the Congregation.
 
 The congregation confesses to all the canonical books of the Old and New
 Testaments as God’s revealed Word, and to all the Symbols of the Lutheran
@@ -105,4 +106,4 @@ decided. The Confessional Writings of the Church are: The Apostolic, the
 Nicene, the Athanasian Symbol; the Unaltered Augsburg Confession, its Apology
 (or Defense), the Smalcald Articles, D. Luther’s Larger and Smaller Catechism,
 and the Formula of Concord.
-
+```
