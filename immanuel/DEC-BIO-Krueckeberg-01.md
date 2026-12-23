@@ -8,11 +8,12 @@
 
 ## Transliteration
 
-```text
+```{div}
+:class: doc-text
 
 33
 
-             [†]Johann Heinrich Krückeberg [†]                                No. 2
+`[†]Johann Heinrich Krückeberg [†]                                No. 2`
 
 geboren den 12ten August 1806 in Behrenbusch Fürstenthum Schaumburg Lippe,
 getauft in der ev. luth. Kirche zu Petzen von Pastor Stille.  Seine Taufpathen
@@ -48,7 +49,9 @@ sich auch sogleich anschloß.
 
 ## Translation
 
-```text
+```{div}
+:class: doc-text
+
 No. 2
 
 Johann Heinrich Krückeberg
