@@ -213,3 +213,7 @@ article.article-grid { --body-width: calc(60ch + 2rem + 7 * 0.75rem); }
 @media screen and (min-width: 1536px) {
   footer.footer:has(.nav-toggle) { column-gap: 1rem; }
 }
+
+/* flat-table cells: a list that starts a cell gets no top margin, so it lines up
+   with the text in the cells beside it (flat-table.mjs adds the flat-table class) */
+table.flat-table :is(td, th) > :is(ul, ol):first-child { margin-top: 0; }
