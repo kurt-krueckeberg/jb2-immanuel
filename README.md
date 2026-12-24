@@ -6,6 +6,17 @@ You must clone the repo this way:
 
 `git clone --recurse-submodules https://github.com/kurt-krueckeberg/jb2-immanuel`
 
+### To switch the project to the latest jb2-extensions
+
+To switch the project to the latest jb2-extensions, run these inside the project's folder:
+
+```text
+git pull
+git submodule update --remote
+git commit -am "Update jb2-extensions"
+git push
+```
+
 ## flat-table
 
 Tables with cells spanning rows or columns use the `flat-table` directive from
