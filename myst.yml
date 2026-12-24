@@ -5,8 +5,8 @@ project:
     - name: Kurt Krueckeberg
   github: kurt-krueckeberg/jb2-immanuel
   plugins:
-    - flat-table.mjs
-    - link-images.mjs
+    - jb2-extensions/flat-table.mjs
+    - jb2-extensions/link-images.mjs
   exports:
     - format: typst
       template: plain_typst_book
