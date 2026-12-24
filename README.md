@@ -1,24 +1,12 @@
 # Immanuel, Decatur, Indiana, Church Records (Jupyter Book 2)
 
-Jupyter Book 2 (MyST) version of the
-[sphinx-immanuel](https://github.com/kurt-krueckeberg/sphinx-immanuel) Jupyter Book 1 project:
-the Immanuel Lutheran Church register, Decatur, Indiana, 1850-1905.
+## Cloning
 
-All configuration, including the table of contents and the PDF export, is in `myst.yml`.
+You must clone the repo this way:
 
-## Plugins
+`git clone --recurse-submodules https://github.com/kurt-krueckeberg/jb2-immanuel`
 
-`myst.yml` loads two plugins from the repository root. They are the same files
-as in [jb2-nla](https://github.com/kurt-krueckeberg/jb2-nla).
-
-```yaml
-project:
-  plugins:
-    - flat-table.mjs
-    - link-images.mjs
-```
-
-### flat-table
+## flat-table
 
 Tables with cells spanning rows or columns use the `flat-table` directive from
 JB1 (linuxdoc), written exactly as before with `{rspan}` and `{cspan}`. MyST has
@@ -30,7 +18,7 @@ JB2 ignores `:widths:` on a `list-table`, so a `list-table` with `:widths:`
 is converted to a `flat-table`, which keeps the column widths. This project had
 none.
 
-### link-images
+## link-images
 
 `link-images.mjs` makes every image a link to its own file, so clicking it opens
 the full image in a new browser tab. It replaces the JB1 `clickable-images.js`.
